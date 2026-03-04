@@ -1,0 +1,22 @@
+# Move build artifacts
+build/
+**/.coverage*
+**/.trace
+**/traces/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment (no secrets)
+.env
+.env.local
+
+# Documentation drafts
+drafts/
